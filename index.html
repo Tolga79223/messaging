@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>WhatsApp Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="auth" class="auth-container">
+        <h2 id="authTitle">Login</h2>
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+        <button id="authBtn">Login</button>
+        <p>
+            <span id="toggleText">Don’t have an account?</span>
+            <span id="toggleLink"> Register</span>
+        </p>
+        <p class="error" id="errorMsg"></p>
+    </div>
+
+    <div id="app" class="app-container hidden">
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <span id="currentUser"></span>
+            </div>
+        </div>
+        <div class="chat-panel">
+            <div class="chat-messages" id="chatMessages"></div>
+            <div class="chat-input">
+                <textarea id="messageInput" placeholder="Type a message..." rows="1"></textarea>
+                <button id="sendBtn">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
